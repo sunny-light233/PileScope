@@ -1,0 +1,480 @@
+{
+  "candidates": 614,
+  "filters": {
+    "PASS": 370,
+    "Ref": 244
+  },
+  "excluded": 0,
+  "truth_count": 371,
+  "missed": [],
+  "model": {
+    "tp": 361,
+    "fp": 9,
+    "fn": 10,
+    "precision": 0.975676,
+    "recall": 0.973046,
+    "f1": 0.974359,
+    "concordance": 0.936288,
+    "genotype_f1": 0.912281,
+    "matrix": [
+      [
+        234,
+        9,
+        0
+      ],
+      [
+        10,
+        227,
+        5
+      ],
+      [
+        0,
+        18,
+        111
+      ]
+    ]
+  },
+  "baseline": {
+    "tp": 365,
+    "fp": 139,
+    "fn": 6,
+    "precision": 0.724206,
+    "recall": 0.983827,
+    "f1": 0.834286,
+    "concordance": 0.939726,
+    "genotype_f1": 0.784,
+    "matrix": [
+      [
+        104,
+        139,
+        0
+      ],
+      [
+        6,
+        230,
+        6
+      ],
+      [
+        0,
+        16,
+        113
+      ]
+    ]
+  },
+  "ablation": {
+    "tp": 361,
+    "fp": 6,
+    "fn": 10,
+    "precision": 0.983651,
+    "recall": 0.973046,
+    "f1": 0.97832,
+    "concordance": 0.936288,
+    "genotype_f1": 0.915989,
+    "matrix": [
+      [
+        237,
+        6,
+        0
+      ],
+      [
+        10,
+        225,
+        7
+      ],
+      [
+        0,
+        16,
+        113
+      ]
+    ]
+  },
+  "by_type": {
+    "SNP": {
+      "tp": 220,
+      "fp": 4,
+      "fn": 9,
+      "precision": 0.982143,
+      "recall": 0.960699,
+      "f1": 0.971302,
+      "concordance": 0.931818,
+      "genotype_f1": 0.905077,
+      "matrix": [
+        [
+          162,
+          4,
+          0
+        ],
+        [
+          9,
+          139,
+          2
+        ],
+        [
+          0,
+          13,
+          66
+        ]
+      ]
+    },
+    "INS": {
+      "tp": 73,
+      "fp": 3,
+      "fn": 1,
+      "precision": 0.960526,
+      "recall": 0.986486,
+      "f1": 0.973333,
+      "concordance": 0.958904,
+      "genotype_f1": 0.933333,
+      "matrix": [
+        [
+          29,
+          3,
+          0
+        ],
+        [
+          1,
+          41,
+          1
+        ],
+        [
+          0,
+          2,
+          29
+        ]
+      ]
+    },
+    "DEL": {
+      "tp": 68,
+      "fp": 2,
+      "fn": 0,
+      "precision": 0.971429,
+      "recall": 1.0,
+      "f1": 0.985507,
+      "concordance": 0.926471,
+      "genotype_f1": 0.913043,
+      "matrix": [
+        [
+          43,
+          2,
+          0
+        ],
+        [
+          0,
+          47,
+          2
+        ],
+        [
+          0,
+          3,
+          16
+        ]
+      ]
+    }
+  },
+  "by_length": {
+    "1\u20135 bp": {
+      "tp": 141,
+      "fp": 5,
+      "fn": 1,
+      "precision": 0.965753,
+      "recall": 0.992958,
+      "f1": 0.979167,
+      "concordance": 0.943262,
+      "genotype_f1": 0.923611,
+      "matrix": [
+        [
+          72,
+          5,
+          0
+        ],
+        [
+          1,
+          88,
+          3
+        ],
+        [
+          0,
+          5,
+          45
+        ]
+      ]
+    }
+  },
+  "review": {
+    "scored": 345,
+    "corrected": 4,
+    "worsened": 7
+  },
+  "sweep": {
+    "0": {
+      "tp": 361,
+      "fp": 9,
+      "fn": 10,
+      "precision": 0.975676,
+      "recall": 0.973046,
+      "f1": 0.974359,
+      "concordance": 0.936288,
+      "genotype_f1": 0.912281,
+      "matrix": [
+        [
+          234,
+          9,
+          0
+        ],
+        [
+          10,
+          227,
+          5
+        ],
+        [
+          0,
+          18,
+          111
+        ]
+      ]
+    },
+    "3": {
+      "tp": 361,
+      "fp": 9,
+      "fn": 10,
+      "precision": 0.975676,
+      "recall": 0.973046,
+      "f1": 0.974359,
+      "concordance": 0.936288,
+      "genotype_f1": 0.912281,
+      "matrix": [
+        [
+          234,
+          9,
+          0
+        ],
+        [
+          10,
+          227,
+          5
+        ],
+        [
+          0,
+          18,
+          111
+        ]
+      ]
+    },
+    "5": {
+      "tp": 356,
+      "fp": 3,
+      "fn": 15,
+      "precision": 0.991643,
+      "recall": 0.959569,
+      "f1": 0.975342,
+      "concordance": 0.935393,
+      "genotype_f1": 0.912329,
+      "matrix": [
+        [
+          240,
+          3,
+          0
+        ],
+        [
+          15,
+          222,
+          5
+        ],
+        [
+          0,
+          18,
+          111
+        ]
+      ]
+    },
+    "10": {
+      "tp": 335,
+      "fp": 1,
+      "fn": 36,
+      "precision": 0.997024,
+      "recall": 0.902965,
+      "f1": 0.947666,
+      "concordance": 0.931343,
+      "genotype_f1": 0.882603,
+      "matrix": [
+        [
+          242,
+          1,
+          0
+        ],
+        [
+          36,
+          201,
+          5
+        ],
+        [
+          0,
+          18,
+          111
+        ]
+      ]
+    },
+    "15": {
+      "tp": 305,
+      "fp": 0,
+      "fn": 66,
+      "precision": 1.0,
+      "recall": 0.822102,
+      "f1": 0.902367,
+      "concordance": 0.92459,
+      "genotype_f1": 0.83432,
+      "matrix": [
+        [
+          243,
+          0,
+          0
+        ],
+        [
+          65,
+          172,
+          5
+        ],
+        [
+          1,
+          18,
+          110
+        ]
+      ]
+    },
+    "20": {
+      "tp": 259,
+      "fp": 0,
+      "fn": 112,
+      "precision": 1.0,
+      "recall": 0.698113,
+      "f1": 0.822222,
+      "concordance": 0.915058,
+      "genotype_f1": 0.752381,
+      "matrix": [
+        [
+          243,
+          0,
+          0
+        ],
+        [
+          110,
+          127,
+          5
+        ],
+        [
+          2,
+          17,
+          110
+        ]
+      ]
+    },
+    "30": {
+      "tp": 197,
+      "fp": 0,
+      "fn": 174,
+      "precision": 1.0,
+      "recall": 0.530997,
+      "f1": 0.693662,
+      "concordance": 0.898477,
+      "genotype_f1": 0.623239,
+      "matrix": [
+        [
+          243,
+          0,
+          0
+        ],
+        [
+          170,
+          67,
+          5
+        ],
+        [
+          4,
+          15,
+          110
+        ]
+      ]
+    },
+    "40": {
+      "tp": 148,
+      "fp": 0,
+      "fn": 223,
+      "precision": 1.0,
+      "recall": 0.398922,
+      "f1": 0.570328,
+      "concordance": 0.885135,
+      "genotype_f1": 0.504817,
+      "matrix": [
+        [
+          243,
+          0,
+          0
+        ],
+        [
+          213,
+          25,
+          4
+        ],
+        [
+          10,
+          13,
+          106
+        ]
+      ]
+    }
+  },
+  "threshold": 3,
+  "threshold_source": "validation",
+  "network": "cascade",
+  "simulation": "standard",
+  "criteria": {
+    "snp_count": 2,
+    "indel_count": 2,
+    "snp_fraction": 0.08,
+    "indel_fraction": 0.08,
+    "max_indel": 50
+  },
+  "has_bed": false,
+  "routing": {
+    "stats": 269,
+    "fusion": 345
+  },
+  "resolved": {},
+  "snp_gq": 12,
+  "indel_gq": 15,
+  "small_calibration": {
+    "temperature": 1.01,
+    "count": 2191,
+    "nll_before": 0.16290543773949964,
+    "nll_after": 0.16288875073874226,
+    "snp": {
+      "gq": 12,
+      "accepted": 326,
+      "errors": 3,
+      "eligible": 454,
+      "fallback": false
+    },
+    "indel": {
+      "gq": 15,
+      "accepted": 117,
+      "errors": 1,
+      "eligible": 235,
+      "fallback": false
+    }
+  },
+  "disabled": [],
+  "reasons": {
+    "accepted": 269,
+    "discordant": 102,
+    "low_gq": 160,
+    "repeat": 13,
+    "weak_flanks": 10,
+    "competing": 60
+  },
+  "calibration": {
+    "temperature": 1.02,
+    "count": 2191,
+    "nll_before": 0.1486228933718806,
+    "nll_after": 0.14857900502114066
+  }
+}

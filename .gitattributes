@@ -1,0 +1,14 @@
+* text=auto
+*.py text eol=lf
+*.js text eol=lf
+*.cjs text eol=lf
+*.css text eol=lf
+*.cmd text eol=crlf
+*.png binary
+*.pt binary
+*.npz binary
+*.bam binary
+*.gz binary
+# Keep the recorded inputs and outputs byte-identical across platforms.
+demo/** -text
+validation/** -text

@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101729">
+<title>PileScope · 变异检测工作台</title>
+<style>{{style.css}}</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <div class="brand">
+      <svg width="38" height="38" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+        <g transform="rotate(38 20 20)" stroke-linecap="round">
+          <path d="M12 2C12 18 28 22 28 38" stroke="#7fe2dd" stroke-width="4.3"/>
+          <path d="M28 2C28 18 12 22 12 38" stroke="#aea3ff" stroke-width="4.3"/>
+          <path d="M12 6H28M15 12H25M15 28H25M12 34H28" stroke="#c7d8ff" stroke-width="2.1"/>
+        </g>
+      </svg>PileScope
+    </div>
+    <nav aria-label="查看报告">
+      <button id="browse" aria-pressed="true"><svg viewBox="0 0 24 24"><path d="M3 5h13m-9 5h14M3 15h13m-9 5h14"/></svg>位点浏览</button>
+      <button id="assess" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M3 3v18h18M8 16V9m5 7V4m5 12v-5"/></svg>实验评估</button>
+    </nav>
+    <div id="dataset"></div>
+    <button id="save"><svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>导出 VCF</button>
+  </div>
+</header>
+<main class="wrap">
+  <div class="intro"><h1 id="title">变异证据浏览器</h1><div id="run"></div></div>
+  <div id="viewer">
+    <aside>
+      <div class="filters">
+        <div class="between"><h2><svg viewBox="0 0 24 24"><path d="M8 5h13M8 12h13M8 19h13M3 5h.5M3 12h.5M3 19h.5"/></svg>候选位点</h2><span id="count" aria-live="polite"></span></div>
+        <label class="search"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+          <input type="search" id="search" placeholder="搜索序列名或位置" aria-label="搜索序列名或位置">
+        </label>
+        <div class="filtersGrid">
+          <select id="kind" aria-label="变异类型"><option value="">全部类型</option><option>SNP</option><option>INS</option><option>DEL</option></select>
+          <select id="status" aria-label="筛选状态"><option value="">全部结果</option><option>PASS</option><option value="Ref">参考型</option><option>LowQual</option><option>Conflict</option><option value="Overlap">重叠冲突</option></select>
+          <select id="source" aria-label="判定模型" hidden><option value="">全部模型</option><option value="stats">小模型直接判定</option><option value="fusion">卷积模型复核</option></select>
+          <select id="reason" aria-label="分流原因" hidden><option value="">分流原因</option></select>
+        </div>
+      </div>
+      <div class="head"><span>位置</span><span>等位变化</span><span>结果</span></div>
+      <div id="list"></div>
+    </aside>
+    <section id="detail"></section>
+  </div>
+  <section id="evaluation" hidden></section>
+  <footer><span>本地离线报告 · 模型概率未经临床校准，仅供课程实验。</span><b>PileScope 3.0</b></footer>
+</main>
+<template id="art"><svg class="helix" viewBox="0 0 380 180" preserveAspectRatio="xMaxYMid slice" aria-hidden="true"></svg></template>
+<script id="payload" type="application/json">{{data}}</script><script>{{app.js}}</script>
+</body></html>

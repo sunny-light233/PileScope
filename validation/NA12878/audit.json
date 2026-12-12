@@ -1,0 +1,104 @@
+{
+  "project": "3.0.0",
+  "sample": "NA12878",
+  "torch": "2.10.0+cu126",
+  "numpy": "2.4.4",
+  "device": "cpu",
+  "bam_records": 52035,
+  "input_sha256": {
+    "NA12878_S1.chr20.10_10p1mb.bam": "0b82858821bd8817df03b35f90cdfcb2bae53af5ab46e61b8bcff1ad9ba49643",
+    "ucsc.hg19.chr20.unittest.fasta.gz": "ec79703b6819d323c1f2da6a15c259384bb3b678914ab34176ea5d11af60988d",
+    "test_nist.b37_chr20_100kbp_at_10mb.vcf.gz": "50cf21fa136216c6aa92d71120d275965cbc0507d82ec1e98800713d92ef3044",
+    "test_nist.b37_chr20_100kbp_at_10mb.bed": "7105c5d3a7b0efb726562f9ec22b1a3ca31e0ef1c568e1d6f1f703e0407a9553",
+    "fusion.pt": "734ddb8ffbe47347d13f856719d45d98831b55262e3937d5e8413df6fb47f87f",
+    "stats.pt": "1fe946dbbe5845480cba2c92dc7ea609bd0ae27884e8e4ea5d4578bfa79fcc43",
+    "stats.policy.json": "8d3bded02df43531aaf19f02c8f615aeae939e14ac7dbbbd846986808c90da07"
+  },
+  "bed_intervals": 11,
+  "bed_bp": 8999,
+  "truth_pass": 221,
+  "truth_scored": 49,
+  "pass_all": 224,
+  "pass_scored": 48,
+  "exact_alleles": 48,
+  "correct_genotypes": 46,
+  "outside_multiallelic": [
+    [
+      "chr20",
+      10004223,
+      "A",
+      "AA,AG"
+    ]
+  ],
+  "vcf_sha256": "e847fdef4565373803ed1a466ee61c0d78e967fca4eaa79353c3cf9a94097b27",
+  "blind_sha256": "e847fdef4565373803ed1a466ee61c0d78e967fca4eaa79353c3cf9a94097b27",
+  "identical_tensors": true,
+  "independent_recount": true,
+  "full_fusion": {
+    "tp": 48,
+    "fp": 0,
+    "fn": 1,
+    "precision": 1.0,
+    "recall": 0.979592,
+    "f1": 0.989691,
+    "concordance": 0.958333,
+    "genotype_f1": 0.948454,
+    "matrix": [
+      [
+        20,
+        0,
+        0
+      ],
+      [
+        1,
+        12,
+        0
+      ],
+      [
+        0,
+        2,
+        34
+      ]
+    ]
+  },
+  "threshold": 3,
+  "fixed_qual5": {
+    "tp": 47,
+    "fp": 0,
+    "fn": 2,
+    "precision": 1.0,
+    "recall": 0.959184,
+    "f1": 0.979167,
+    "concordance": 0.957447,
+    "genotype_f1": 0.9375,
+    "matrix": [
+      [
+        20,
+        0,
+        0
+      ],
+      [
+        2,
+        11,
+        0
+      ],
+      [
+        0,
+        2,
+        34
+      ]
+    ]
+  },
+  "quickstart": {
+    "region": "chr20:10000000-10010000",
+    "truth": 48,
+    "tp": 47,
+    "fp": 0,
+    "fn": 1,
+    "precision": 1.0,
+    "recall": 0.979167,
+    "f1": 0.989474,
+    "concordance": 0.957447,
+    "genotype_f1": 0.947368
+  }
+}
